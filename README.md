@@ -1,2 +1,2 @@
-# leetcode-solutions-
-collection of my leetcode solutions in python ,java, sql includes problem - solving approaches , optimised solutions and interview preparation practice.
+# DSA with Python 
+collection of my leetcode, geekforgeek and Unstop solutions in python , sql includes problem - solving approaches , optimised solutions and interview preparation practice.
